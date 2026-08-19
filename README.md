@@ -1,5 +1,6 @@
 # Hi there 👋!
-I'm Mohamed Iro, a software developer focused on building practical applications and systems for real-world business needs **.
+
+I'm **[Mohamed Iro](https://github.com/Iro-sources)**, a software developer focused on building practical applications and systems for real-world business needs.
 
 I work across the stack using **C#/.NET, Java, Spring Boot, React, and SQL**, with an interest in designing applications that solve real business problems.
 
