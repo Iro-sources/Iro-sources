@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there I'm Mohamed Iro 👋
 
 <!--
 **Iro-sources/Iro-sources** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I'm a software developer focused on building modern applications with C#/.NET, Java, Spring Boot, and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on personal and full-stack projects
+- 🌱 Continuously expanding my knowledge of modern software development
+- 💻 Interested in backend systems, APIs, databases, and application architecture
+
+### Connect with me
+
+- LinkedIn
+- Instagram
