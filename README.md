@@ -1,8 +1,5 @@
-# Hi there, I'm <img src="./header.svg" alt="Mohamed Iro 👋">
-
-## Software Developer
-
-I build practical software solutions with a focus on **e-commerce, business systems, and API-driven applications**.
+# Hi there 👋!
+I'm Mohamed Iro, a software developer focused on building practical applications and systems for real-world business needs **.
 
 I work across the stack using **C#/.NET, Java, Spring Boot, React, and SQL**, with an interest in designing applications that solve real business problems.
 
