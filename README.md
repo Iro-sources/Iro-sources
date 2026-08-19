@@ -21,14 +21,16 @@ Git • GitHub
 
 ---
 
-## 🚀 What I'm Working On
+🚀 What I'm Building
 
-I'm currently building full-stack applications and exploring:
+I'm focused on developing software for real-world business use cases, including:
 
-* API development
-* Database design
-* Application architecture
-* Clean and maintainable code
+🛒 E-commerce applications
+⚙️ Business management systems
+🔗 REST APIs and system integrations
+🗄️ Database-driven applications
+🔐 Authentication and user management
+  
 
 ---
 
@@ -36,10 +38,3 @@ I'm currently building full-stack applications and exploring:
 
 I'm currently updating my portfolio with projects that better represent my recent work.
 
-Check out my pinned repositories below ↓
-
----
-
-## 🤝 Connect With Me
-
-[LinkedIn](YOUR-LINKEDIN-URL) • [Instagram](YOUR-INSTAGRAM-URL)
