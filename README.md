@@ -1,15 +1,34 @@
-## Hi there I'm Mohamed Iro 👋
+Hi there, I'm Mohamed Iro 👋
+Software Developer
 
-<!--
-**Iro-sources/Iro-sources** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy building practical, well-structured applications and turning ideas into working software.
+My main technologies are C#/.NET, Java, Spring Boot, and SQL, and I’m continuously expanding my skills in full-stack development.
 
-I'm a software developer focused on building modern applications with C#/.NET, Java, Spring Boot, and SQL.
+🛠️ Tech Stack
 
-- 🔭 Currently working on personal and full-stack projects
-- 🌱 Continuously expanding my knowledge of modern software development
-- 💻 Interested in backend systems, APIs, databases, and application architecture
+Languages
+C# • Java • SQL • Python
 
-### Connect with me
+Frameworks & Technologies
+.NET • Spring Boot • REACT • REST APIs
 
-- LinkedIn
-- Instagram
+Tools
+Git • GitHub
+
+🚀 What I'm Working On
+
+I'm currently building full-stack and backend projects focused on:
+
+API development
+Database design
+Application architecture
+Clean and maintainable code
+📌 Featured Projects
+
+I'm currently updating my portfolio with projects that better represent my recent work.
+
+Check out my pinned repositories below ↓
+
+🤝 Connect With Me
+
+LinkedIn • Instagram
