@@ -1,4 +1,6 @@
-# Hi there, I'm Mohamed Iro 👋
+# Hi there, I'm <p align="left">
+  <img src="./header.svg" alt="Mohamed Iro 👋">
+</p>
 
 ## Software Developer
 
