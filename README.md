@@ -15,7 +15,7 @@ C# • Java • SQL • Python
 .NET • Spring Boot • REST APIs
 
 **Frontend**
-React • HTML • CSS • JavaScript
+React • HTML • CSS • JavaScript/TypeScript
 
 **Tools**
 Git • GitHub
