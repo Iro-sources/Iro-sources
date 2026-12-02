@@ -9,7 +9,7 @@ I work across the stack using **C#/.NET, Java, Spring Boot, React, and SQL**, wi
 ## 🛠️ Tech Stack
 
 **Languages**
-C# • Java • SQL • Python
+C# • Java • SQL • Python • JavaScript
 
 **Backend**
 .NET • Spring Boot • REST APIs
